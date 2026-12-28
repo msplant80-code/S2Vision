@@ -141,9 +141,9 @@ class OverlayService : Service() {
                 bmp,
                 prefs.getInt("minArea", 400).toDouble(),
                 prefs.getInt("hMin", 0),
-                prefs.getInt("hMax", 180),
-                prefs.getInt("sMin", 120),
-                prefs.getInt("vMin", 90)
+                prefs.getInt("hMax", 15),
+                prefs.getInt("sMin", 80),
+                prefs.getInt("vMin", 60)
             )
             bmp.recycle()
             frames++
